@@ -3,7 +3,7 @@
 
 Jogo de futebol para navegador em que você monta o melhor Sport Club do Recife de todos os tempos e enfrenta rivais e times históricos.
 
-**[Jogar agora](https://joaovitordevweb.github.io/omelhorsport/?v=4)**
+**[Jogar agora](https://joaovitordevweb.github.io/omelhorsport/)**
 
 ## Como funciona
 
