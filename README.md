@@ -1,10 +1,9 @@
-# O Melhor Sport
+<img width="1920" height="540" alt="image" src="https://github.com/user-attachments/assets/76fffde9-0134-478f-b9e4-ebbc2a73cdb7" />
+
 
 Jogo de futebol para navegador em que você monta o melhor Sport Club do Recife de todos os tempos e enfrenta rivais e times históricos.
 
 **[Jogar agora](https://joaovitordevweb.github.io/omelhorsport/)**
-
-![Tela inicial do jogo](capa.png)
 
 ## Como funciona
 
