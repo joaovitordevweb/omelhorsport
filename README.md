@@ -51,7 +51,6 @@ git clone https://github.com/joaovitordevweb/omelhorsport.git
 
 Criado e mantido por **J. Vitor Santos**.
 
-- WhatsApp: [(81) 98925-7337](https://wa.me/5581989257337)
 - E-mail: [j.vitorsantos.dev@gmail.com](mailto:j.vitorsantos.dev@gmail.com)
 
 Encontrou um erro ou uma informação histórica errada? Pode me escrever.
