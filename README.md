@@ -3,14 +3,14 @@
 
 Jogo de futebol para navegador em que você monta o melhor Sport Club do Recife de todos os tempos e enfrenta rivais e times históricos.
 
-**[Jogar agora](https://joaovitordevweb.github.io/omelhorsport/)**
+**[Jogar agora](https://joaovitordevweb.github.io/omelhorsport/?v=3)**
 
 ## Como funciona
 
 1. Para cada posição, o jogo sorteia três opções, todas com a mesma chance de aparecer. Você escolhe uma.
 2. Complete os 11 titulares e escolha o técnico.
 3. Entre em campo e tome decisões durante a partida. A postura do time e o discurso mudam o jogo e a reação do adversário.
-4. Se for campeão, compartilhe o card com o seu time.
+4. Seja campeão para liberar o card em formato stories, com o time, o artilheiro e os resultados.
 
 ## O que tem no jogo
 
@@ -26,7 +26,7 @@ Jogo de futebol para navegador em que você monta o melhor Sport Club do Recife 
 | --- | --- |
 | Campanha | Sete jogos de mata-mata, cada um mais difícil |
 | América | Sete jogos contra rivais do Sport na Libertadores e na Sul-Americana |
-| Reviva a História | Nove decisões, de 1977 a 2023, com o time da época ou com o seu |
+| Reviva a História | Dez decisões, de 1977 a 2023, com o time da época ou com o seu |
 | Clássicos | Náutico e Santa Cruz em seus melhores anos |
 | Dois jogadores | Draft alternado no mesmo aparelho e confronto direto |
 
